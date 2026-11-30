@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:40:17.328839+00:00",
+  "generatedAt": "2026-11-30T20:34:17.799188+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5598,6 +5598,25 @@
       "url": "https://www.youtube.com/watch?v=-qkqxYq6EpA",
       "thumbnail": "https://i.ytimg.com/vi/-qkqxYq6EpA/mqdefault.jpg",
       "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "5hntALPeMBo",
+      "title": "私利私欲企画を掴み取れ！チーム対抗なないろバトル！【無料パート】",
+      "channel": "にじさんじ",
+      "channelType": "nico",
+      "day": "2026-11-29",
+      "start": "2026-11-29T10:55:11Z",
+      "end": "2026-11-29T12:00:13Z",
+      "scheduledStart": "2026-11-29T11:00:00Z",
+      "actualStart": "2026-11-29T10:55:11Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=5hntALPeMBo",
+      "thumbnail": "https://i.ytimg.com/vi/5hntALPeMBo/mqdefault.jpg",
+      "candidate": true,
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.0,

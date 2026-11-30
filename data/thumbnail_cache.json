@@ -1463,5 +1463,10 @@
     "ratio": 0.076,
     "tiles": 9,
     "isGreen": false
+  },
+  "5hntALPeMBo": {
+    "ratio": 0.0,
+    "tiles": 0,
+    "isGreen": false
   }
 }
