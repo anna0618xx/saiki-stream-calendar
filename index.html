@@ -747,7 +747,56 @@ button:focus:not(:focus-visible){outline:none!important;box-shadow:none!importan
 #weekArea .weekEvent.tag-video.paid{border:3px solid #8C4664!important;background:#F5E9F0!important}
 .dayVideoLabel{position:absolute;z-index:4;right:5px;bottom:4px;padding:2px 4px;border-radius:4px;background:#8C4664;color:#fff;font-size:9px;font-weight:750}
 @media(max-width:540px){#calendar .day.has-stream.tag-video,#calendar .day.has-stream.has-paid.tag-video{padding:2px!important}.dayVideoLabel{font-size:8px;right:3px;bottom:3px}}
-</style></head><body><div class="shell"><header class="header"><div class="headerIntro"><div class="headerBrand"><h1>佐伯イッテツ</h1><div class="headerGreeting">やあ （´・ω・｀)ようこそ、佐伯イッテツの配信記録へ。</div></div><div class="headerMilestones" aria-label="記念日と推し歴"><div class="mileCard birthdayLine" title="佐伯イッテツの誕生日"><img class="milestoneIcon pixelAsset" src="images/ui_cake.png" alt="" aria-hidden="true"><span class="birthdayText"><b>12/1</b><small id="birthdayCount" aria-label="誕生日までの日数"></small></span></div><div><div class="mileCard oshiLine"><img class="milestoneIcon pixelAsset" src="images/ui_handshake.png" alt="" aria-hidden="true"><span class="oshiText"><b id="oshiDays">--日</b><small>2025/5/20〜</small></span></div></div></div></div><div class="actions headerActions"><button class="btn" id="addSchedule">＋ 予定・グッズ</button><button class="btn primary" id="add">＋ 配信を追加</button></div></header><section class="upcomingNotice" id="upcomingNotice" hidden aria-label="直近の予定" aria-live="polite"></section><section class="statsShell" aria-label="配信記録の統計"><div class="statsToolbar"><strong>表示月の配信記録</strong><div class="statsActions"><button type="button" class="btn sm captureLaunch" id="captureLaunch">🖼 スクショ回収</button><button type="button" class="btn sm" id="captureReviewLaunch" hidden>🖼 候補をまとめて確認</button><button type="button" class="btn sm" id="statsPrivacy" aria-pressed="true">◉ 金額を隠す</button><button type="button" class="btn sm" id="statsToggle" aria-expanded="true" aria-controls="statsContents">⌃ たたむ</button></div></div><div class="stats" id="statsContents"><div class="stat"><span>配信数</span><b id="monthCount">0</b><small> 本</small><small id="monthVideoCount" class="videoCountNote">動画 0本</small></div><div class="stat"><span>総配信時間</span><b id="monthDuration">—</b></div><div class="stat sensitive"><span>貯金額</span><b id="monthSaved">¥＊＊＊</b></div><div class="stat sensitive"><span>累計貯金額</span><b id="totalSaved">¥＊＊＊</b></div><small id="statsDurationNote" class="statsDurationNote" hidden>※ 開始時刻・配信時間が未確認の記録は、総配信時間から除外しています。</small></div></section><div class="layout"><aside class="side scheduleSidebar"><div class="sideTop"><h2>SCHEDULE <small id="scheduleUpcomingCount" class="scheduleUpcomingCount"></small></h2><div class="scheduleHeaderActions"><button class="btn sm scheduleToggle" id="scheduleToggle" type="button" aria-controls="scheduleFoldBody" aria-expanded="false">⌄ 開く</button></div></div><div class="scheduleFoldBody" id="scheduleFoldBody"><h3 class="sideHeading">UPCOMING</h3><div id="upcoming"></div><details class="history"><summary>HISTORY <span id="pastCount"></span></summary><div id="pastSchedules"></div></details></div></aside><main class="main"><div class="mainTop"><div class="nav"><button class="iconbtn" id="prev" aria-label="前の期間"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></button><h2 id="period"></h2><button class="iconbtn" id="next" aria-label="次の期間"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button><button class="btn sm" id="today">今日</button></div><div class="switch"><button id="monthBtn" class="active">月</button><button id="weekBtn">週</button></div></div><div class="calendar" id="calendar"></div><div id="weekArea" hidden></div><section class="unpaidPanel compactUnpaid" id="unpaidPanel" aria-label="未計上の配信一覧" hidden><div class="unpaidHeading"><div class="unpaidTitle"><span class="searchSymbol" aria-hidden="true">⌕</span><strong>未計上の配信</strong><span id="unpaidCountBadge" class="unpaidCountBadge">0件</span></div><button class="unpaidChevron" id="toggleUnpaid" type="button" aria-expanded="false" aria-controls="unpaidContent" aria-label="未計上の配信を展開">⌄</button></div><div id="unpaidContent" hidden><div class="unpaidActions"><label for="unpaidScope">対象期間</label><select id="unpaidScope" aria-label="未計上の表示期間"><option value="month">表示月のみ</option><option value="all">全期間</option></select></div><div id="unpaidList"></div></div></section><details class="details candidateDisclosure" id="goodsCandidateSection" hidden><summary>Wikiのグッズ候補 <small id="goodsCandidateCount"></small></summary><div class="candidateInner"><div class="candidateToolbar"><button class="btn sm" id="refreshGoods" type="button">候補を確認</button></div><div id="goodsCandidates"></div></div></details><details class="details candidateDisclosure" id="streamCandidateSection" hidden><summary>他チャンネル・公式の出演候補 <small id="candidateCount"></small></summary><div class="candidateInner"><div id="candidates"></div></div></details><section class="details"><div class="detailshead"><h3 id="selectedLabel"></h3><div class="actions"><button class="btn sm" id="addForDay">＋ 配信</button></div></div><div id="streams"></div><div id="dailySchedule"></div></section></main></div><div class="dataManagement"><div><strong>DATA MANAGEMENT</strong></div><div class="actions"><button class="btn" id="export" title="端末内に保存した記録や画像は定期的にバックアップしてください">バックアップ出力</button><button class="btn" id="import">バックアップ読込</button><input id="importFile" type="file" accept="application/json,.json" hidden></div></div></div><dialog id="captureDialog" class="captureDialog">
+
+/* 12/1 birthday celebration — restrained burgundy/pink confetti, no interaction blocking. */
+.birthdayLine.birthdayToday{
+  background:linear-gradient(110deg,#7E3A5B,#A45176);
+  border:1px solid #DAA8C2;
+  border-radius:11px;
+  padding:4px 8px;
+  box-shadow:0 0 0 1px #FFC7DE2D,0 0 16px #DF6BA72C;
+  height:auto;min-height:41px;
+}
+.birthdayLine.birthdayToday .birthdayText b{color:#FFF6F9!important;font-size:16px;letter-spacing:.025em}
+.birthdayLine.birthdayToday .birthdayText small{color:#FFE2EE!important;font-size:10px;font-weight:750;letter-spacing:.045em}
+.birthdayLine.birthdayToday .milestoneIcon{filter:drop-shadow(0 0 4px #FFDCE5A6)}
+.birthdayConfettiToggle{
+  border:1px solid #F6C8DF70;border-radius:7px;background:#FFFFFF19;color:#FFF1F7;
+  width:24px;height:24px;min-width:24px;padding:0;display:grid;place-items:center;
+  font-size:14px;cursor:pointer;line-height:1;margin-left:2px
+}
+.birthdayConfettiToggle:hover{background:#FFFFFF38}
+.birthdayConfettiToggle:focus-visible{outline:2px solid #FFF1F7;outline-offset:2px}
+.birthdayConfettiToggle[hidden]{display:none!important}
+.birthdayConfettiLayer{
+  position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20;
+  isolation:isolate;user-select:none
+}
+.birthdayConfettiPiece{
+  display:block;position:absolute;top:-14vh;left:var(--confetti-left);
+  width:var(--confetti-width);height:var(--confetti-height);
+  border-radius:var(--confetti-radius);
+  background:var(--confetti-color);opacity:0;
+  transform:translate3d(0,-5vh,0) rotate(0deg);
+  animation:saikiBirthdayFall var(--confetti-duration) linear var(--confetti-delay) infinite;
+  will-change:transform,opacity
+}
+@keyframes saikiBirthdayFall{
+  0%{transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0}
+  8%{opacity:.65}
+  82%{opacity:.58}
+  100%{transform:translate3d(var(--confetti-drift),124vh,0) rotate(var(--confetti-turn));opacity:0}
+}
+@media(max-width:540px){
+  .birthdayConfettiPiece:nth-child(n+17){display:none}
+  .birthdayLine.birthdayToday{padding:3px 6px}
+  .birthdayLine.birthdayToday .birthdayText small{font-size:9px;letter-spacing:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .birthdayConfettiLayer{display:none!important}
+  .birthdayConfettiPiece{animation:none!important}
+}
+</style></head><body><div class="shell"><header class="header"><div class="headerIntro"><div class="headerBrand"><h1>佐伯イッテツ</h1><div class="headerGreeting">やあ （´・ω・｀)ようこそ、佐伯イッテツの配信記録へ。</div></div><div class="headerMilestones" aria-label="記念日と推し歴"><div class="mileCard birthdayLine" title="佐伯イッテツの誕生日"><img class="milestoneIcon pixelAsset" src="images/ui_cake.png" alt="" aria-hidden="true"><span class="birthdayText"><b id="birthdayDateLabel">12/1</b><small id="birthdayCount" aria-label="誕生日までの日数"></small></span><button class="birthdayConfettiToggle" id="birthdayConfettiToggle" type="button" aria-label="紙吹雪を止める" title="紙吹雪を止める" hidden>✦</button></div><div><div class="mileCard oshiLine"><img class="milestoneIcon pixelAsset" src="images/ui_handshake.png" alt="" aria-hidden="true"><span class="oshiText"><b id="oshiDays">--日</b><small>2025/5/20〜</small></span></div></div></div></div><div class="actions headerActions"><button class="btn" id="addSchedule">＋ 予定・グッズ</button><button class="btn primary" id="add">＋ 配信を追加</button></div></header><section class="upcomingNotice" id="upcomingNotice" hidden aria-label="直近の予定" aria-live="polite"></section><section class="statsShell" aria-label="配信記録の統計"><div class="statsToolbar"><strong>表示月の配信記録</strong><div class="statsActions"><button type="button" class="btn sm captureLaunch" id="captureLaunch">🖼 スクショ回収</button><button type="button" class="btn sm" id="captureReviewLaunch" hidden>🖼 候補をまとめて確認</button><button type="button" class="btn sm" id="statsPrivacy" aria-pressed="true">◉ 金額を隠す</button><button type="button" class="btn sm" id="statsToggle" aria-expanded="true" aria-controls="statsContents">⌃ たたむ</button></div></div><div class="stats" id="statsContents"><div class="stat"><span>配信数</span><b id="monthCount">0</b><small> 本</small><small id="monthVideoCount" class="videoCountNote">動画 0本</small></div><div class="stat"><span>総配信時間</span><b id="monthDuration">—</b></div><div class="stat sensitive"><span>貯金額</span><b id="monthSaved">¥＊＊＊</b></div><div class="stat sensitive"><span>累計貯金額</span><b id="totalSaved">¥＊＊＊</b></div><small id="statsDurationNote" class="statsDurationNote" hidden>※ 開始時刻・配信時間が未確認の記録は、総配信時間から除外しています。</small></div></section><div class="layout"><aside class="side scheduleSidebar"><div class="sideTop"><h2>SCHEDULE <small id="scheduleUpcomingCount" class="scheduleUpcomingCount"></small></h2><div class="scheduleHeaderActions"><button class="btn sm scheduleToggle" id="scheduleToggle" type="button" aria-controls="scheduleFoldBody" aria-expanded="false">⌄ 開く</button></div></div><div class="scheduleFoldBody" id="scheduleFoldBody"><h3 class="sideHeading">UPCOMING</h3><div id="upcoming"></div><details class="history"><summary>HISTORY <span id="pastCount"></span></summary><div id="pastSchedules"></div></details></div></aside><main class="main"><div class="mainTop"><div class="nav"><button class="iconbtn" id="prev" aria-label="前の期間"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></button><h2 id="period"></h2><button class="iconbtn" id="next" aria-label="次の期間"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button><button class="btn sm" id="today">今日</button></div><div class="switch"><button id="monthBtn" class="active">月</button><button id="weekBtn">週</button></div></div><div class="calendar" id="calendar"></div><div id="weekArea" hidden></div><section class="unpaidPanel compactUnpaid" id="unpaidPanel" aria-label="未計上の配信一覧" hidden><div class="unpaidHeading"><div class="unpaidTitle"><span class="searchSymbol" aria-hidden="true">⌕</span><strong>未計上の配信</strong><span id="unpaidCountBadge" class="unpaidCountBadge">0件</span></div><button class="unpaidChevron" id="toggleUnpaid" type="button" aria-expanded="false" aria-controls="unpaidContent" aria-label="未計上の配信を展開">⌄</button></div><div id="unpaidContent" hidden><div class="unpaidActions"><label for="unpaidScope">対象期間</label><select id="unpaidScope" aria-label="未計上の表示期間"><option value="month">表示月のみ</option><option value="all">全期間</option></select></div><div id="unpaidList"></div></div></section><details class="details candidateDisclosure" id="goodsCandidateSection" hidden><summary>Wikiのグッズ候補 <small id="goodsCandidateCount"></small></summary><div class="candidateInner"><div class="candidateToolbar"><button class="btn sm" id="refreshGoods" type="button">候補を確認</button></div><div id="goodsCandidates"></div></div></details><details class="details candidateDisclosure" id="streamCandidateSection" hidden><summary>他チャンネル・公式の出演候補 <small id="candidateCount"></small></summary><div class="candidateInner"><div id="candidates"></div></div></details><section class="details"><div class="detailshead"><h3 id="selectedLabel"></h3><div class="actions"><button class="btn sm" id="addForDay">＋ 配信</button></div></div><div id="streams"></div><div id="dailySchedule"></div></section></main></div><div class="dataManagement"><div><strong>DATA MANAGEMENT</strong></div><div class="actions"><button class="btn" id="export" title="端末内に保存した記録や画像は定期的にバックアップしてください">バックアップ出力</button><button class="btn" id="import">バックアップ読込</button><input id="importFile" type="file" accept="application/json,.json" hidden></div></div></div><dialog id="captureDialog" class="captureDialog">
 <h2>スクショ一括回収（PC試験版）</h2>
 <p class="note">公開アーカイブを1本ずつ表示し、開始10分付近の画面を撮影します。メン限・他チャンネル・スクショ登録済みの配信は対象外。貯金の計上状態とは無関係です。</p>
 <div class="captureScopeNote"><strong>表示中の期間のスクショ未登録分</strong><p class="note" id="capturePeriodText">期間を確認しています…</p></div>
@@ -1368,7 +1417,72 @@ function receiveMemberTime(){
   $('metadataNote').textContent='✅ YouTube画面から開始時刻を取得しました。'+(raw.end?'終了時刻も取得済み。':'配信時間は動画の長さからの目安です。')+'内容を確認して保存してください。';
 }
 setupMemberTimeBookmarklet();receiveMemberTime();
-function updateHeaderMilestones(){const now=new Date(),todayUTC=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());let birthdayYear=now.getFullYear();if(now.getMonth()>11||(now.getMonth()===11&&now.getDate()>1))birthdayYear++;const birthdayUTC=Date.UTC(birthdayYear,11,1);const startUTC=Date.UTC(2025,4,20);$('birthdayCount').textContent='あと'+Math.round((birthdayUTC-todayUTC)/86400000)+'日';$('oshiDays').textContent=Math.max(0,Math.round((todayUTC-startUTC)/86400000)+1)+'日'}updateHeaderMilestones();
+
+/* Display December 1st in Japan as the birthday, regardless of browser timezone. */
+const birthdayMotion=window.matchMedia('(prefers-reduced-motion:reduce)');
+let birthdayConfettiEnabled=sessionStorage.getItem('saiki-birthday-confetti-off-v1')!=='1';
+function saikiJstDate(now=new Date()){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(now);
+ const part=kind=>Number(parts.find(x=>x.type===kind)?.value);
+ return {year:part('year'),month:part('month'),day:part('day')};
+}
+function birthdayConfettiLayer(){
+ let layer=$('birthdayConfettiLayer');
+ if(layer)return layer;
+ layer=ele('div','birthdayConfettiLayer');
+ layer.id='birthdayConfettiLayer';
+ layer.setAttribute('aria-hidden','true');
+ const colors=['#F3B5D0','#D977A3','#F9D8A0','#BA8CA6','#B6A4CF','#F8E4EE','#9E5376'];
+ for(let i=0;i<28;i++){
+  const piece=ele('i','birthdayConfettiPiece');
+  piece.style.setProperty('--confetti-left',((i*37+13)%97+1)+'%');
+  piece.style.setProperty('--confetti-width',(4+i%3*2)+'px');
+  piece.style.setProperty('--confetti-height',(6+i%4*2)+'px');
+  piece.style.setProperty('--confetti-radius',i%5===0?'50%':'1px');
+  piece.style.setProperty('--confetti-color',colors[i%colors.length]);
+  piece.style.setProperty('--confetti-duration',(10+(i*7%10))+'s');
+  piece.style.setProperty('--confetti-delay',(-((i*11)%17)-i%4/4)+'s');
+  piece.style.setProperty('--confetti-drift',((i%2?-1:1)*(15+i*19%110))+'px');
+  piece.style.setProperty('--confetti-turn',((i%2?-1:1)*(220+i*41%570))+'deg');
+  layer.append(piece);
+ }
+ document.body.append(layer);
+ return layer;
+}
+function refreshBirthdayConfetti(isBirthday){
+ const canAnimate=isBirthday&&!birthdayMotion.matches;
+ const button=$('birthdayConfettiToggle');
+ button.hidden=!canAnimate;
+ const title=birthdayConfettiEnabled?'紙吹雪を止める':'紙吹雪を表示する';
+ button.title=title;button.setAttribute('aria-label',title);
+ button.setAttribute('aria-pressed',String(birthdayConfettiEnabled));
+ const existing=$('birthdayConfettiLayer');
+ if(!canAnimate||!birthdayConfettiEnabled){existing?.remove();return}
+ birthdayConfettiLayer();
+}
+$('birthdayConfettiToggle').onclick=()=>{
+ birthdayConfettiEnabled=!birthdayConfettiEnabled;
+ sessionStorage.setItem('saiki-birthday-confetti-off-v1',birthdayConfettiEnabled?'0':'1');
+ refreshBirthdayConfetti(true);
+};
+function updateHeaderMilestones(){
+ const {year,month,day}=saikiJstDate();
+ const todayUTC=Date.UTC(year,month-1,day),birthdayToday=month===12&&day===1;
+ const nextBirthdayYear=month===12&&day>1?year+1:year;
+ const birthdayUTC=Date.UTC(nextBirthdayYear,11,1),startUTC=Date.UTC(2025,4,20);
+ const dateLabel=$('birthdayDateLabel'),count=$('birthdayCount'),card=document.querySelector('.birthdayLine');
+ dateLabel.textContent=birthdayToday?'12/1 ♡':'12/1';
+ count.textContent=birthdayToday?'HAPPY BIRTHDAY!':'あと'+Math.round((birthdayUTC-todayUTC)/86400000)+'日';
+ count.setAttribute('aria-label',birthdayToday?'本日は佐伯イッテツの誕生日':'誕生日までの日数');
+ card.classList.toggle('birthdayToday',birthdayToday);
+ refreshBirthdayConfetti(birthdayToday);
+ $('oshiDays').textContent=Math.max(0,Math.round((todayUTC-startUTC)/86400000)+1)+'日';
+}
+updateHeaderMilestones();
+setInterval(updateHeaderMilestones,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateHeaderMilestones()});
+if(birthdayMotion.addEventListener)birthdayMotion.addEventListener('change',updateHeaderMilestones);
+
 let mobileScheduleOpen=false;
 function syncScheduleLayout(){
  const mobile=window.matchMedia('(max-width:780px)').matches;
