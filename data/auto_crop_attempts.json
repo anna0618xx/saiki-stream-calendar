@@ -214,5 +214,11 @@
     "result": "unavailable",
     "stage": "yt_dlp",
     "reason": "bot_check"
+  },
+  "lLggTjnRo8c": {
+    "at": "2026-12-02T05:05:39.089315+00:00",
+    "result": "unavailable",
+    "stage": "yt_dlp",
+    "reason": "bot_check"
   }
 }

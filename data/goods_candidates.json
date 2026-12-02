@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-01T05:34:14.471480+09:00",
+  "generatedAt": "2026-12-02T14:05:21.146605+09:00",
   "candidates": [
+    {
+      "id": "wiki-reserveStart-2026-12-01-d7660b584d",
+      "title": "誕生日グッズ＆ボイス2026",
+      "date": "2026-12-01",
+      "kind": "reserveStart",
+      "sourceUrl": "https://wikiwiki.jp/nijisanji/佐伯イッテツ/スケジュール",
+      "detailUrl": "",
+      "source": "nijisanji-wiki",
+      "note": "誕生日グッズ＆ボイス2026 販売開始"
+    },
     {
       "id": "wiki-reserveStart-2026-12-01-0a6e4ad27c",
       "title": "発売予定/発売中の期間限定グッズ",
@@ -12,6 +22,16 @@
       "note": "販売期間 ：2026年12月1日(火)18:00～12月7日(月)23:59"
     },
     {
+      "id": "wiki-deadline-2026-12-03-e623b2b75f",
+      "title": "Unit Selection Calendar 2027 受注再販",
+      "date": "2026-12-03",
+      "kind": "deadline",
+      "sourceUrl": "https://wikiwiki.jp/nijisanji/佐伯イッテツ/スケジュール",
+      "detailUrl": "",
+      "source": "nijisanji-wiki",
+      "note": "Unit Selection Calendar 2027 受注再販締切"
+    },
+    {
       "id": "wiki-deadline-2026-12-03-d72068ffc1",
       "title": "最新常設グッズ",
       "date": "2026-12-03T23:59",
@@ -20,6 +40,16 @@
       "detailUrl": "",
       "source": "nijisanji-wiki",
       "note": "受注再販期間 ：11月26日(木)20:00～ 12月3日(木)23:59 ※受注分のお届け時期：2027年2月上旬以降"
+    },
+    {
+      "id": "wiki-deadline-2026-12-07-d7660b584d",
+      "title": "誕生日グッズ＆ボイス2026",
+      "date": "2026-12-07",
+      "kind": "deadline",
+      "sourceUrl": "https://wikiwiki.jp/nijisanji/佐伯イッテツ/スケジュール",
+      "detailUrl": "",
+      "source": "nijisanji-wiki",
+      "note": "誕生日グッズ＆ボイス2026 販売終了"
     },
     {
       "id": "wiki-deadline-2026-12-07-0a6e4ad27c",

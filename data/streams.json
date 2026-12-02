@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:34:17.799188+00:00",
+  "generatedAt": "2026-12-02T05:05:23.967294+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5628,11 +5628,11 @@
       "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
       "channelType": "self",
       "day": "2026-12-01",
-      "start": "2026-12-01T11:00:00Z",
-      "end": null,
+      "start": "2026-12-01T10:59:09Z",
+      "end": "2026-12-01T11:46:52Z",
       "scheduledStart": "2026-12-01T11:00:00Z",
-      "actualStart": null,
-      "status": "scheduled",
+      "actualStart": "2026-12-01T10:59:09Z",
+      "status": "ended",
       "url": "https://www.youtube.com/watch?v=lLggTjnRo8c",
       "thumbnail": "https://i.ytimg.com/vi/lLggTjnRo8c/mqdefault.jpg",
       "candidate": false,
