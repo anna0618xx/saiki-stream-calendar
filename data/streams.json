@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:05:23.967294+00:00",
+  "generatedAt": "2026-12-03T09:31:30.403064+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5639,6 +5639,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.076,
+      "available": true
+    },
+    {
+      "videoId": "ARHZRyXeLf8",
+      "title": "平　←あまりにも横スクの鉄筋の足場【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-03",
+      "start": "2026-12-03T05:29:48Z",
+      "end": "2026-12-03T07:20:49Z",
+      "scheduledStart": "2026-12-03T05:30:00Z",
+      "actualStart": "2026-12-03T05:29:48Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=ARHZRyXeLf8",
+      "thumbnail": "https://i.ytimg.com/vi/ARHZRyXeLf8/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "chat",
+      "greenScore": 1.0,
       "available": true
     }
   ],

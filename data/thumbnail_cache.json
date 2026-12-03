@@ -1468,5 +1468,10 @@
     "ratio": 0.0,
     "tiles": 0,
     "isGreen": false
+  },
+  "ARHZRyXeLf8": {
+    "ratio": 1.0,
+    "tiles": 108,
+    "isGreen": true
   }
 }
