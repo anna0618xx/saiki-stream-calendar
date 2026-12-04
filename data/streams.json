@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:31:30.403064+00:00",
+  "generatedAt": "2026-12-04T10:01:48.260512+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5639,6 +5639,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.076,
+      "available": true
+    },
+    {
+      "videoId": "93uhc09daFE",
+      "title": "【#テツるべnosh】気になるメニューを一緒に食べる【星導ショウ/佐伯イッテツ/にじさんじ】",
+      "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+      "channelType": "other",
+      "day": "2026-12-03",
+      "start": "2026-12-03T10:59:14Z",
+      "end": "2026-12-03T12:21:05Z",
+      "scheduledStart": "2026-12-03T11:00:00Z",
+      "actualStart": "2026-12-03T10:59:14Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=93uhc09daFE",
+      "thumbnail": "https://i.ytimg.com/vi/93uhc09daFE/mqdefault.jpg",
+      "candidate": true,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.088,
       "available": true
     },
     {
