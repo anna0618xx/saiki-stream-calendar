@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:01:48.260512+00:00",
+  "generatedAt": "2026-12-05T16:39:06.803335+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5677,6 +5677,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "chat",
       "greenScore": 1.0,
+      "available": true
+    },
+    {
+      "videoId": "BWYu_omvTzk",
+      "title": "【METAPHOR RE FANTAZIO #1】最初の魔法はな～んだ　※ネタバレ注意【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-05",
+      "start": "2026-12-05T04:59:47Z",
+      "end": "2026-12-05T11:13:22Z",
+      "scheduledStart": "2026-12-05T05:00:00Z",
+      "actualStart": "2026-12-05T04:59:47Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=BWYu_omvTzk",
+      "thumbnail": "https://i.ytimg.com/vi/BWYu_omvTzk/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
       "available": true
     }
   ],
