@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:39:06.803335+00:00",
+  "generatedAt": "2026-12-06T16:39:20.885456+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5692,6 +5692,25 @@
       "status": "ended",
       "url": "https://www.youtube.com/watch?v=BWYu_omvTzk",
       "thumbnail": "https://i.ytimg.com/vi/BWYu_omvTzk/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "1_VzrOBymBc",
+      "title": "【DELTARUNE】イッテツがほぼ初見でデルタルーンを実況するそうです。【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-06",
+      "start": "2026-12-06T06:29:54Z",
+      "end": "2026-12-06T12:35:45Z",
+      "scheduledStart": "2026-12-06T06:30:00Z",
+      "actualStart": "2026-12-06T06:29:54Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=1_VzrOBymBc",
+      "thumbnail": "https://i.ytimg.com/vi/1_VzrOBymBc/mqdefault.jpg",
       "candidate": false,
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
