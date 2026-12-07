@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:39:20.885456+00:00",
+  "generatedAt": "2026-12-07T21:05:24.139012+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5715,6 +5715,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "b8k3lz32xSw",
+      "title": "この寒くなると食に興味を持ち始めるんですが、これって冬眠に備えてるんですかね？【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-07",
+      "start": "2026-12-07T11:29:37Z",
+      "end": "2026-12-07T14:09:19Z",
+      "scheduledStart": "2026-12-07T11:30:00Z",
+      "actualStart": "2026-12-07T11:29:37Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=b8k3lz32xSw",
+      "thumbnail": "https://i.ytimg.com/vi/b8k3lz32xSw/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "chat",
+      "greenScore": 1.0,
       "available": true
     }
   ],
