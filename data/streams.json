@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:50:50.464228+00:00",
+  "generatedAt": "2026-12-09T22:50:30.134382+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5753,6 +5753,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "um-N2m62J3g",
+      "title": "【Capcom Fighting Collection】ゆる★セイ【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-09",
+      "start": "2026-12-09T14:27:43Z",
+      "end": "2026-12-09T16:03:34Z",
+      "scheduledStart": "2026-12-09T14:30:00Z",
+      "actualStart": "2026-12-09T14:27:43Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=um-N2m62J3g",
+      "thumbnail": "https://i.ytimg.com/vi/um-N2m62J3g/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.096,
       "available": true
     }
   ],

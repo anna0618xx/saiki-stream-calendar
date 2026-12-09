@@ -1,16 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:23:03.119523+09:00",
-  "candidates": [
-    {
-      "id": "wiki-deadline-2026-12-08-0a6e4ad27c",
-      "title": "発売予定/発売中の期間限定グッズ",
-      "date": "2026-12-08T23:59",
-      "kind": "deadline",
-      "sourceUrl": "https://wikiwiki.jp/nijisanji/佐伯イッテツ/宣伝",
-      "detailUrl": "",
-      "source": "nijisanji-wiki",
-      "note": "オンライン販売期間 ：2026年11月12日(木)12:00～12月8日(火)23:59 発送予定時期 ：2027年4月下旬頃～"
-    }
-  ],
+  "generatedAt": "2026-12-10T07:50:27.358476+09:00",
+  "candidates": [],
   "notice": "Public Wiki-derived hints only; verify details before manually saving."
 }
