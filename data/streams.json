@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:50:30.134382+00:00",
+  "generatedAt": "2026-12-12T00:54:49.883700+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5772,6 +5772,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.096,
+      "available": true
+    },
+    {
+      "videoId": "34EQaCjqLhE",
+      "title": "【PUKEY GODDESS SHOT TRICK】ここに名の通る飲兵衛が居ると聞いたが…？※ネタバレ注意【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-11",
+      "start": "2026-12-11T09:28:55Z",
+      "end": "2026-12-11T11:42:11Z",
+      "scheduledStart": "2026-12-11T09:30:00Z",
+      "actualStart": "2026-12-11T09:28:55Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=34EQaCjqLhE",
+      "thumbnail": "https://i.ytimg.com/vi/34EQaCjqLhE/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.041,
       "available": true
     }
   ],
