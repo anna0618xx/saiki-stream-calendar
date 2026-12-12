@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:54:49.883700+00:00",
+  "generatedAt": "2026-12-12T23:27:11.199468+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5787,6 +5787,25 @@
       "status": "ended",
       "url": "https://www.youtube.com/watch?v=34EQaCjqLhE",
       "thumbnail": "https://i.ytimg.com/vi/34EQaCjqLhE/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.041,
+      "available": true
+    },
+    {
+      "videoId": "UJlpeyyihcE",
+      "title": "【PUKEY GODDESS SHOT TRICK】どけ、そこをどけ　常連のお通りだ※ネタバレ注意【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-12",
+      "start": "2026-12-12T06:15:07Z",
+      "end": "2026-12-12T09:05:21Z",
+      "scheduledStart": "2026-12-12T06:15:00Z",
+      "actualStart": "2026-12-12T06:15:07Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=UJlpeyyihcE",
+      "thumbnail": "https://i.ytimg.com/vi/UJlpeyyihcE/mqdefault.jpg",
       "candidate": false,
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
