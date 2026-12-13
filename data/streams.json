@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:27:11.199468+00:00",
+  "generatedAt": "2026-12-13T23:16:27.996612+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5810,6 +5810,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.041,
+      "available": true
+    },
+    {
+      "videoId": "Lt1xRIy2wZ8",
+      "title": "目を休める雑談　お菓子も食べるよ💓【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-13",
+      "start": "2026-12-13T09:59:36Z",
+      "end": "2026-12-13T11:40:51Z",
+      "scheduledStart": "2026-12-13T10:00:00Z",
+      "actualStart": "2026-12-13T09:59:36Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=Lt1xRIy2wZ8",
+      "thumbnail": "https://i.ytimg.com/vi/Lt1xRIy2wZ8/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "chat",
+      "greenScore": 1.0,
       "available": true
     }
   ],

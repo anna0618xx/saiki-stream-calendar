@@ -1513,5 +1513,10 @@
     "ratio": 0.041,
     "tiles": 4,
     "isGreen": false
+  },
+  "Lt1xRIy2wZ8": {
+    "ratio": 1.0,
+    "tiles": 108,
+    "isGreen": true
   }
 }
