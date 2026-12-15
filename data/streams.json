@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:16:27.996612+00:00",
+  "generatedAt": "2026-12-15T04:09:09.699116+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5829,6 +5829,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "chat",
       "greenScore": 1.0,
+      "available": true
+    },
+    {
+      "videoId": "CgYcURPhnTw",
+      "title": "【RATSHAKER™】ネズミを掴んで！振れ！！！【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-14",
+      "start": "2026-12-14T11:29:23Z",
+      "end": "2026-12-14T12:35:43Z",
+      "scheduledStart": "2026-12-14T11:30:00Z",
+      "actualStart": "2026-12-14T11:29:23Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=CgYcURPhnTw",
+      "thumbnail": "https://i.ytimg.com/vi/CgYcURPhnTw/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.002,
       "available": true
     }
   ],
