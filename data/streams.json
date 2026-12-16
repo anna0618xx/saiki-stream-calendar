@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:09:09.699116+00:00",
+  "generatedAt": "2026-12-16T18:29:03.467823+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5848,6 +5848,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.002,
+      "available": true
+    },
+    {
+      "videoId": "dZOInZ12sIQ",
+      "title": "【#白銀の城  】謎のにおいがプンプンするぜ！【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-16",
+      "start": "2026-12-16T12:59:16Z",
+      "end": "2026-12-16T14:57:31Z",
+      "scheduledStart": "2026-12-16T13:00:00Z",
+      "actualStart": "2026-12-16T12:59:16Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=dZOInZ12sIQ",
+      "thumbnail": "https://i.ytimg.com/vi/dZOInZ12sIQ/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
       "available": true
     }
   ],

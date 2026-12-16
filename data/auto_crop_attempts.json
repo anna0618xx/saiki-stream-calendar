@@ -280,5 +280,11 @@
     "result": "unavailable",
     "stage": "yt_dlp",
     "reason": "bot_check"
+  },
+  "dZOInZ12sIQ": {
+    "at": "2026-12-16T18:29:16.628909+00:00",
+    "result": "unavailable",
+    "stage": "yt_dlp",
+    "reason": "bot_check"
   }
 }
