@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:29:03.467823+00:00",
+  "generatedAt": "2026-12-17T14:41:54.892857+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5863,6 +5863,25 @@
       "status": "ended",
       "url": "https://www.youtube.com/watch?v=dZOInZ12sIQ",
       "thumbnail": "https://i.ytimg.com/vi/dZOInZ12sIQ/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "P-WSE_ZEsbw",
+      "title": "【DELTARUNE　#02後半】館の地下にﾅﾆｶを　探しに行きmass!【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-17",
+      "start": "2026-12-17T09:59:13Z",
+      "end": "2026-12-17T13:34:57Z",
+      "scheduledStart": "2026-12-17T10:00:00Z",
+      "actualStart": "2026-12-17T09:59:13Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=P-WSE_ZEsbw",
+      "thumbnail": "https://i.ytimg.com/vi/P-WSE_ZEsbw/mqdefault.jpg",
       "candidate": false,
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
