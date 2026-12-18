@@ -1533,5 +1533,10 @@
     "ratio": 0.0,
     "tiles": 0,
     "isGreen": false
+  },
+  "imsGgAEC9M4": {
+    "ratio": 1.0,
+    "tiles": 108,
+    "isGreen": true
   }
 }

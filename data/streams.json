@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:41:54.892857+00:00",
+  "generatedAt": "2026-12-18T23:12:58.295197+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5886,6 +5886,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "imsGgAEC9M4",
+      "title": "あなたのような最強になれますか…？【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-19",
+      "start": "2026-12-18T15:29:27Z",
+      "end": "2026-12-18T18:11:02Z",
+      "scheduledStart": "2026-12-18T15:45:00Z",
+      "actualStart": "2026-12-18T15:29:27Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=imsGgAEC9M4",
+      "thumbnail": "https://i.ytimg.com/vi/imsGgAEC9M4/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "chat",
+      "greenScore": 1.0,
       "available": true
     }
   ],
