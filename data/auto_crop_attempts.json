@@ -258,10 +258,10 @@
     "reason": "bot_check"
   },
   "34EQaCjqLhE": {
-    "at": "2026-12-12T00:55:18.009793+00:00",
+    "at": "2026-12-19T13:40:04.580749+00:00",
     "result": "unavailable",
     "stage": "yt_dlp",
-    "reason": "other"
+    "reason": "bot_check"
   },
   "UJlpeyyihcE": {
     "at": "2026-12-12T23:27:25.076543+00:00",
