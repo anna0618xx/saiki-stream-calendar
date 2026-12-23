@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:52:14.320271+00:00",
+  "generatedAt": "2026-12-22T23:59:45.564549+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5920,6 +5920,25 @@
       "status": "ended",
       "url": "https://www.youtube.com/watch?v=KJYKpuYXkqU",
       "thumbnail": "https://i.ytimg.com/vi/KJYKpuYXkqU/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "QJI1nJpv0lk",
+      "title": "【STREET FIGHTER 6 】ただいま～！アレクアレクアレク～！！【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-23",
+      "start": "2026-12-22T15:57:48Z",
+      "end": "2026-12-22T18:15:43Z",
+      "scheduledStart": "2026-12-22T16:00:00Z",
+      "actualStart": "2026-12-22T15:57:48Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=QJI1nJpv0lk",
+      "thumbnail": "https://i.ytimg.com/vi/QJI1nJpv0lk/mqdefault.jpg",
       "candidate": false,
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
