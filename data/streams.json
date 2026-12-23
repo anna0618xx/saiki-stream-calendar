@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:59:45.564549+00:00",
+  "generatedAt": "2026-12-23T15:17:48.309309+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -5940,6 +5940,25 @@
       "url": "https://www.youtube.com/watch?v=QJI1nJpv0lk",
       "thumbnail": "https://i.ytimg.com/vi/QJI1nJpv0lk/mqdefault.jpg",
       "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "VtZGLoL-Rlg",
+      "title": "【すごく】こたつと相性がいい配信【Oriens/にじさんじ】",
+      "channel": "Oriensオリエンス【にじさんじ】",
+      "channelType": "official",
+      "day": "2026-12-23",
+      "start": "2026-12-23T11:00:09Z",
+      "end": "2026-12-23T12:14:25Z",
+      "scheduledStart": "2026-12-23T11:00:00Z",
+      "actualStart": "2026-12-23T11:00:09Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=VtZGLoL-Rlg",
+      "thumbnail": "https://i.ytimg.com/vi/VtZGLoL-Rlg/mqdefault.jpg",
+      "candidate": true,
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.0,
