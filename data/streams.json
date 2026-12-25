@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:49:14.545429+00:00",
+  "generatedAt": "2026-12-25T15:16:58.292831+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -6000,6 +6000,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "ZHGE_l2rIR4",
+      "title": "【モンスターハンター ダブルクロス】聖夜に人知れず戦う漢　※ネタバレ注意【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-25",
+      "start": "2026-12-25T09:29:22Z",
+      "end": "2026-12-25T14:41:46Z",
+      "scheduledStart": "2026-12-25T09:30:00Z",
+      "actualStart": "2026-12-25T09:29:22Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=ZHGE_l2rIR4",
+      "thumbnail": "https://i.ytimg.com/vi/ZHGE_l2rIR4/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.008,
       "available": true
     }
   ],
