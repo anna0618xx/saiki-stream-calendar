@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:16:58.292831+00:00",
+  "generatedAt": "2026-12-26T14:30:27.496680+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -6019,6 +6019,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.008,
+      "available": true
+    },
+    {
+      "videoId": "xSz4TxT4V_U",
+      "title": "【DELTARUNE　#03】ここから先はマジで未知！【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-26",
+      "start": "2026-12-26T10:58:40Z",
+      "end": null,
+      "scheduledStart": "2026-12-26T11:00:00Z",
+      "actualStart": "2026-12-26T10:58:40Z",
+      "status": "live",
+      "url": "https://www.youtube.com/watch?v=xSz4TxT4V_U",
+      "thumbnail": "https://i.ytimg.com/vi/xSz4TxT4V_U/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
       "available": true
     }
   ],
