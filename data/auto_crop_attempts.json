@@ -328,5 +328,11 @@
     "result": "unavailable",
     "stage": "yt_dlp",
     "reason": "bot_check"
+  },
+  "xSz4TxT4V_U": {
+    "at": "2026-12-26T23:11:27.077700+00:00",
+    "result": "unavailable",
+    "stage": "yt_dlp",
+    "reason": "bot_check"
   }
 }
