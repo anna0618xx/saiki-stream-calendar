@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:54:44.876303+00:00",
+  "generatedAt": "2026-12-27T23:21:23.459212+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -6047,10 +6047,10 @@
       "channelType": "self",
       "day": "2026-12-27",
       "start": "2026-12-27T12:14:54Z",
-      "end": null,
+      "end": "2026-12-27T17:18:39Z",
       "scheduledStart": "2026-12-27T12:15:00Z",
       "actualStart": "2026-12-27T12:14:54Z",
-      "status": "live",
+      "status": "ended",
       "url": "https://www.youtube.com/watch?v=F081eViaPNY",
       "thumbnail": "https://i.ytimg.com/vi/F081eViaPNY/mqdefault.jpg",
       "candidate": false,
