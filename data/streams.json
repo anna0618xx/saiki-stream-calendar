@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:11:09.446838+00:00",
+  "generatedAt": "2026-12-27T14:54:44.876303+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -6034,6 +6034,25 @@
       "status": "ended",
       "url": "https://www.youtube.com/watch?v=xSz4TxT4V_U",
       "thumbnail": "https://i.ytimg.com/vi/xSz4TxT4V_U/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "F081eViaPNY",
+      "title": "【DELTARUNE　#04】え？これテレビなんですか？ピースピース【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-27",
+      "start": "2026-12-27T12:14:54Z",
+      "end": null,
+      "scheduledStart": "2026-12-27T12:15:00Z",
+      "actualStart": "2026-12-27T12:14:54Z",
+      "status": "live",
+      "url": "https://www.youtube.com/watch?v=F081eViaPNY",
+      "thumbnail": "https://i.ytimg.com/vi/F081eViaPNY/mqdefault.jpg",
       "candidate": false,
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
