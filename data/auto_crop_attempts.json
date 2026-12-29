@@ -340,5 +340,11 @@
     "result": "unavailable",
     "stage": "yt_dlp",
     "reason": "bot_check"
+  },
+  "fRmthMU_eaE": {
+    "at": "2026-12-29T16:02:06.736976+00:00",
+    "result": "unavailable",
+    "stage": "yt_dlp",
+    "reason": "bot_check"
   }
 }
