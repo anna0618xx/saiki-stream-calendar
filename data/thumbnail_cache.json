@@ -1578,5 +1578,10 @@
     "ratio": 0.0,
     "tiles": 0,
     "isGreen": false
+  },
+  "fRmthMU_eaE": {
+    "ratio": 1.0,
+    "tiles": 108,
+    "isGreen": true
   }
 }

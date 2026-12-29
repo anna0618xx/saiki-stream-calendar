@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:21:23.459212+00:00",
+  "generatedAt": "2026-12-29T02:39:22.123753+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -6057,6 +6057,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.0,
+      "available": true
+    },
+    {
+      "videoId": "fRmthMU_eaE",
+      "title": "俺もそっち側に立たせてくれ!!!!【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2026-12-29",
+      "start": "2026-12-28T23:14:33Z",
+      "end": null,
+      "scheduledStart": "2026-12-28T23:15:00Z",
+      "actualStart": "2026-12-28T23:14:33Z",
+      "status": "live",
+      "url": "https://www.youtube.com/watch?v=fRmthMU_eaE",
+      "thumbnail": "https://i.ytimg.com/vi/fRmthMU_eaE/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "chat",
+      "greenScore": 1.0,
       "available": true
     }
   ],
