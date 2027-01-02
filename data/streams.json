@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:19:30.505247+00:00",
+  "generatedAt": "2027-01-02T14:53:59.969958+00:00",
   "streams": [
     {
       "videoId": "sfyLkXoiIWg",
@@ -6114,6 +6114,25 @@
       "source": "nijisanji-wiki-2026",
       "suggestedTag": "",
       "greenScore": 0.006,
+      "available": true
+    },
+    {
+      "videoId": "opcshuTqkJU",
+      "title": "【恐応研式 恐怖診断】恐怖が知りたい【にじさんじ／佐伯イッテツ】",
+      "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+      "channelType": "self",
+      "day": "2027-01-02",
+      "start": "2027-01-02T11:59:11Z",
+      "end": "2027-01-02T14:03:46Z",
+      "scheduledStart": "2027-01-02T12:00:00Z",
+      "actualStart": "2027-01-02T11:59:11Z",
+      "status": "ended",
+      "url": "https://www.youtube.com/watch?v=opcshuTqkJU",
+      "thumbnail": "https://i.ytimg.com/vi/opcshuTqkJU/mqdefault.jpg",
+      "candidate": false,
+      "source": "nijisanji-wiki-2026",
+      "suggestedTag": "",
+      "greenScore": 0.0,
       "available": true
     }
   ],
